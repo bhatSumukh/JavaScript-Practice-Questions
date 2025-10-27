@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Practice Questions</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f7f9fc;
+      color: #222;
+      margin: 30px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+      font-size: 2em;
+    }
+
+    details {
+      background: white;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 15px;
+    }
+
+    summary {
+      font-weight: 600;
+      font-size: 1.1em;
+      color: #34495e;
+      cursor: pointer;
+      outline: none;
+    }
+
+    pre {
+      background: #1e1e1e;
+      color: #e0e0e0;
+      padding: 12px;
+      border-radius: 10px;
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+
+    code {
+      font-family: Consolas, monospace;
+      font-size: 0.95em;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        margin: 15px;
+      }
+      pre {
+        font-size: 0.85em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>JS Practice Questions</h1>
+
+  <!-- Numbers and Math -->
+  <details open>
+    <summary>1️⃣ Numbers and Math</summary>
+    <pre><code>// 1. Add two numbers
+let a = 10;
+let b = 5;
+console.log("a + b =", a + b);
+
+// 2. Difference, product, quotient
+console.log("a - b =", a - b);
+console.log("a * b =", a * b);
+console.log("a / b =", a / b);
+
+// 3. Area of a circle
+let radius = 5;
+let area = Math.PI * radius * radius;
+console.log("Area of circle:", area);
+
+// 4. Random number between 1 and 10
+let random = Math.floor(Math.random() * 10) + 1;
+console.log("Random number:", random);
+
+// 5. Round up and down
+let num = 4.6;
+console.log("Ceil:", Math.ceil(num));
+console.log("Floor:", Math.floor(num));
+</code></pre>
+  </details>
+
+  <!-- Strings -->
+  <details>
+    <summary>2️⃣ Strings</summary>
+    <pre><code>// 1. Full name
+let firstName = "Sumukh";
+let lastName = "Bhat";
+console.log("Full Name:", firstName + " " + lastName);
+
+// 2. String properties
+let message = "JavaScript is fun!";
+console.log("Length:", message.length);
+console.log("First char:", message[0]);
+console.log("Last char:", message[message.length - 1]);
+
+// 3. Uppercase
+let lower = "hello world";
+console.log("Uppercase:", lower.toUpperCase());
+
+// 4. Concatenate
+console.log("I love " + "JavaScript");
+
+// 5. Check if word exists
+let sentence = "I love to code every day.";
+console.log(sentence.includes("code"));
+</code></pre>
+  </details>
+
+  <!-- Variables -->
+  <details>
+    <summary>3️⃣ Variables</summary>
+    <pre><code>// 1. Age increment
+let age = 18;
+console.log("Current age:", age);
+console.log("Next year:", age + 1);
+
+// 2. Boolean change
+let isRaining = true;
+console.log("Initially raining:", isRaining);
+isRaining = false;
+console.log("Now raining:", isRaining);
+
+// 3. Swap two variables
+let x = 5, y = 10;
+let temp = x;
+x = y;
+y = temp;
+console.log("x =", x, "y =", y);
+</code></pre>
+  </details>
+
+  <!-- Booleans and If -->
+  <details>
+    <summary>4️⃣ Booleans and If-Statements</summary>
+    <pre><code>// 1. Check adult or minor
+let age1 = 18;
+if (age1 >= 18) console.log("You are an adult");
+else console.log("You are a minor");
+
+// 2. Even or odd
+let num2 = 7;
+if (num2 % 2 === 0) console.log("Even");
+else console.log("Odd");
+
+// 3. Positive, negative, or zero
+let number = -3;
+if (number > 0) console.log("Positive");
+else if (number < 0) console.log("Negative");
+else console.log("Zero");
+
+// 4. Pass or fail
+let marks = 75;
+if (marks >= 40) console.log("Pass");
+else console.log("Fail");
+
+// 5. Leap year
+let year = 2024;
+if ((year % 4 === 0 && year % 100 !== 0) || year % 400 === 0)
+    console.log("Leap year");
+else
+    console.log("Not a leap year");
+</code></pre>
+  </details>
+
+  <!-- Functions -->
+  <details>
+    <summary>5️⃣ Functions</summary>
+    <pre><code>// 1. Greet
+function greet() {
+  console.log("Hello, welcome to JS!");
+}
+greet();
+
+// 2. Add
+function add(a, b) {
+  return a + b;
+}
+console.log(add(5, 4));
+
+// 3. Square
+function square(num) {
+  return num * num;
+}
+console.log(square(2));
+
+// 4. isEven
+function isEven(num) {
+  return num % 2 === 0;
+}
+console.log(isEven(6));
+console.log(isEven(3));
+
+// 5. Calculate area
+function calculateArea(radius) {
+  return Math.PI * radius * radius;
+}
+console.log(calculateArea(2));
+</code></pre>
+  </details>
+
+  <!-- Function Exercises -->
+  <details>
+    <summary>6️⃣ Function Exercises</summary>
+    <pre><code>// 1. Greet User
+function greetUser(name) {
+  return `Hello, ${name}! Welcome back!`;
+}
+console.log(greetUser("Sumukh"));
+
+// 2. Add and Double
+function addAndDouble(a, b) {
+  let sum = a + b;
+  return sum * 2;
+}
+console.log(addAndDouble(3, 2));
+
+// 3. Average
+function average(num1, num2, num3) {
+  return (num1 + num2 + num3) / 3;
+}
+console.log(average(10, 20, 30));
+
+// 4. Find Greater
+function findGreater(x, y) {
+  if (x > y) return "x is greater";
+  else if (y > x) return "y is greater";
+  else return "Both are equal";
+}
+console.log(findGreater(5, 8));
+
+// 5. Sum of Squares
+function squareNum(num) {
+  return num * num;
+}
+function sumOfSquares(a, b) {
+  return squareNum(a) + squareNum(b);
+}
+console.log(sumOfSquares(2, 3));
+</code></pre>
+  </details>
+
+  <!-- Advanced Function -->
+  <details>
+    <summary>7️⃣ Student Report</summary>
+    <pre><code>function getGrade(marks) {
+  if (marks >= 90) return "A+";
+  else if (marks >= 75) return "A";
+  else if (marks >= 60) return "B";
+  else if (marks >= 40) return "C";
+  else return "F";
+}
+
+function studentReport(name, marks) {
+  let grade = getGrade(marks);
+  let status = marks >= 40 ? "Pass" : "Fail";
+  return `${name} scored ${marks} marks and got grade ${grade}. ${status}.`;
+}
+
+console.log(studentReport("Sumukh", 90));
+console.log(studentReport("Sam", 24));
+</code></pre>
+  </details>
+
+  <!-- Objects -->
+  <details>
+    <summary>8️⃣ Objects</summary>
+    <pre><code>// 1. Person object
+const person = { name: "Sam", age: 18, city: "Sirsi" };
+console.log(person);
+
+// 2. Add property
+person.hobby = "Coding";
+console.log(person);
+
+// 3. Function taking object
+function printDetails(obj) {
+  return `${obj.name} is ${obj.age} years old.`;
+}
+console.log(printDetails({ name: "Aarav", age: 20 }));
+
+// 4. Car object
+const car = { brand: "Honda", model: "City", year: 2020 };
+console.log(`My car is a ${car.year} ${car.brand}.`);
+
+// 5. Student object with method
+const student = {
+  greet() {
+    console.log("Hi, I am a student!");
+  }
+};
+student.greet();
+</code></pre>
+  </details>
+<a href="js.html">js</a>
+</body>
+</html>
